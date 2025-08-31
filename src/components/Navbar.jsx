@@ -1,20 +1,24 @@
 import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { FaBars, FaTimes } from "react-icons/fa";
 import coat from "../assets/nigeria-coat-of-arms.png";
+
 export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
 
-  const toggleMenu = () => setIsOpen(!isOpen);
-
+  // shrink navbar on scroll
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50); // if scrolled more than 50px
-    };
+    const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  // helper to get link classes
+  const linkClass = (path) =>
+    location.pathname === path
+      ? "text-green-700 font-semibold"
+      : "text-gray-700 hover:text-green-600";
 
   return (
     <nav
@@ -22,13 +26,10 @@ export default function Navbar() {
         scrolled ? "bg-white shadow-md py-2" : "bg-white shadow-md py-6"
       }`}
     >
-      <div className=" mx-auto px-6 flex flex-col ">
-        {/* Logo / Brand */}
+      <div className="mx-auto px-6 flex flex-col">
         <div className="flex items-center md:gap-8">
           <img
-            className={`transition-all duration-300 ${
-              scrolled ? "w-10 h-10" : "w-16 h-16"
-            }`}
+            className={`transition-all duration-300 ${scrolled ? "w-10 h-10" : "w-16 h-16"}`}
             src={coat}
             alt="Nigerian Coat of Arms"
           />
@@ -41,25 +42,30 @@ export default function Navbar() {
               FEDERAL MINISTRY OF EDUCATION
             </p>
             <p
-            className={`font-bold transition-all duration-600 flex text-center ${
+              className={`font-bold transition-all duration-600 flex text-center ${
                 scrolled ? "text-lg text-red-600 hidden" : "text-md text-red-600"
-              }`}>Polytechnic Education & Allied Institutions Department</p>
-              <div className="flex gap-2 justify-center  ">
-                <Link to="/" className="text-gray-700 hover:text-blue-600">
-                  Home |
-                </Link>
-                <Link to="/about" className="text-gray-700 hover:text-blue-600">
-                  About |
-                </Link>
-                <Link to="/sponsors" className="text-gray-700 hover:text-blue-600">
-                  Sponsors |
-                </Link>
-                <Link to="/contact" className="text-gray-700 hover:text-blue-600">
-                  Contact
-                </Link>
-              </div>
+              }`}
+            >
+              Polytechnic Education & Allied Institutions Department
+            </p>
+
+            {/* NAV LINKS (React Router) */}
+            <div className="flex gap-2 justify-center">
+              <Link to="/" className={linkClass("/")}>
+                Home |
+              </Link>
+              <Link to="/about" className={linkClass("/about")}>
+                About |
+              </Link>
+              <Link to="/sponsors" className={linkClass("/sponsors")}>
+                Sponsors |
+              </Link>
+              <Link to="/contact" className={linkClass("/contact")}>
+                Contact
+              </Link>
+            </div>
           </div>
-        </div>        
+        </div>
       </div>
     </nav>
   );

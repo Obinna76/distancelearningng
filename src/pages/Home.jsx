@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <>
   <Hero />
-  <section className="bg-gray-50">
+  <section id="home" className="bg-gray-50">
     <div className="max-w-4xl mx-auto px-1">
       <div className=" bg-white shadow-lg rounded-2xl p-4">
         <h2 className="text-2xl font-bold text-center mb-4 text-gray-800 px-10">

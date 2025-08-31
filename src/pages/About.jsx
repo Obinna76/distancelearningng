@@ -9,7 +9,7 @@ export default function About() {
 
 The document also introduces Open and Distance Learning (ODL) as an initiative of the National Board for Technical Education (NBTE). This approach was developed to expand access to higher education, create flexible learning opportunities, and meet the growing demand for technical skills across the country. <br />
 
-By covering the different types of distance learning—synchronous, asynchronous, hybrid, and fixed-time programs—the page demonstrates how modern technology is making education more accessible, affordable, and adaptable to the needs of students, workers, and organizations. <br />
+By covering the different types of distance learning: synchronous, asynchronous, hybrid, and fixed-time programs the page demonstrates how modern technology is making education more accessible, affordable, and adaptable to the needs of students, workers, and organizations. <br />
 
 In summary, this page is designed to provide policymakers, educators, learners, and the general public with a clear understanding of how Nigeria’s TVET and ODL systems are shaping the future of education and workforce development.
       </p>

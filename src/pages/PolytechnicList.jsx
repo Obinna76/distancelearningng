@@ -33,6 +33,14 @@ const polytechnics = [
   "Osun State College of Technology, Esa-Oke",
   "Lagos State Polytechnic, Ikorodu",
   "Federal Polytechnic, Ile-Oluji",
+  "Niger Polytechnic, Zungeru",
+  "Abuja School of Pensions & Retirement Planning, Abuja",
+  "Rufus Giwa Polytechnic, Owo",
+  "Lapo Institute for Microfinance and Management Studies, Benin",
+  "Ajayi Polytechnic, Ikere-Ekiti",
+  "Citi Polytechnic, Abuja",
+  "Edo State Polytechnic, Usen",
+  "Federal Polytechnic Offa",
 ];
 
 export default function PolytechnicList() {
@@ -45,8 +53,8 @@ export default function PolytechnicList() {
   return (
     <div className="min-h-screen bg-gray-100 p-6 pt-30">
       <div className="max-w-2xl mx-auto bg-white shadow-lg rounded-xl p-6">
-        <h1 className="text-2xl font-bold text-center mb-4 text-blue-700">
-          Nigerian Polytechnics
+        <h1 className="text-2xl font-bold text-center mb-4 text-green-700">
+          List of participating Nigerian Polytechnics and allied institutions
         </h1>
 
         {/* Search Bar */}

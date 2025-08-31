@@ -4,7 +4,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Sponsors from "./pages/Sponsors";
+import Sponsorship from "./pages/Sponsorship";
 import Contact from "./pages/Contact";
 import PolytechnicList from "./pages/PolytechnicList";
 
@@ -16,7 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/sponsors" element={<Sponsors />} />
+          <Route path="/sponsors" element={<Sponsorship />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/polytechnics" element={<PolytechnicList />} />
         </Routes>

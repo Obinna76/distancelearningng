@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <footer className="bg-blue-900 text-white py-8 mt-auto">
+    <footer className="bg-green-700 text-white py-8 mt-auto">
       <div className="max-w-6xl mx-auto px-4 text-center space-y-3">
         {/* Prepared & Presented */}
         <p className="text-sm tracking-wide">
@@ -17,7 +17,7 @@ export default function Footer() {
         </p>
 
         {/* Divider */}
-        <div className="border-t border-blue-700 mt-6 pt-4">
+        <div className="border-t border-white mt-6 pt-4">
           <p className="text-xs uppercase tracking-wide">
             Property of the Federal Ministry of Education <br />
             <span className="font-semibold">(All Rights Reserved)</span>

@@ -11,7 +11,7 @@ export default function Home() {
       <section className="bg-gray-50">
         <div className="max-w-7xl mx-auto px-1">
       <div className="max-w-3xl bg-white shadow-lg rounded-2xl p-4">
-        <h2 className="text-2xl font-bold text-center mb-4 text-gray-800">
+        <h2 className="text-2xl font-bold text-center mb-4 text-gray-800 px-10">
           TVET & Open Distance Learning in Nigeria
         </h2>
         <p className="text-gray-700 text-justify leading-relaxed">
@@ -28,11 +28,7 @@ export default function Home() {
         </p>
       </div>
     
-          <div className="flex gap-2 justify-center pt-8">
-            <a className="bg-blue-600 text-white rounded-sm px-3 py-1" href="">Section: 1</a>
-            <a className="bg-blue-600 text-white rounded-sm px-3 py-1" href="">Section: 2</a>
-            <a className="bg-blue-600 text-white rounded-sm px-3 py-1" href="">Section: 3</a>
-          </div>
+          
           <div className="grid gap-6 md:grid-cols-3">
             
               <SponsorCard/>

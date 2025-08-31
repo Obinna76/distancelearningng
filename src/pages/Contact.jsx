@@ -2,16 +2,17 @@ import React from "react";
 
 export default function Contact() {
   return (
-    <section className="pt-32 px-6 max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Contact Us</h1>
-      <form className="space-y-4">
-        <input type="text" placeholder="Your Name" className="w-full border p-3 rounded" />
-        <input type="email" placeholder="Your Email" className="w-full border p-3 rounded" />
-        <textarea placeholder="Your Message" rows="4" className="w-full border p-3 rounded"></textarea>
-        <button className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
-          Send Message
-        </button>
-      </form>
+    <section className="flex flex-col gap-4 pb-16 pt-40 px-6 max-w-4xl mx-auto">
+      <h1 className="text-3xl font-bold mb-4">For More Information Contact:</h1>
+      <nl className="list-disc list-inside text-gray-700 leading-relaxed gap-4 flex flex-col font-semibold"> 
+        <li>Federal Ministry of Education Headquarters
+          (Department of Polytechnic Education and Allied Institutes)
+          Federal Secretariat, Phase III, Abuja, Nigeria.
+        </li>
+        <li>National Board for Technical Education (NBTE)
+          Plot 644, Zambezi Crescent, Maitama, Abuja, Nigeria.
+        </li>
+      </nl>
     </section>
   );
 }

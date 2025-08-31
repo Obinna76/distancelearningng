@@ -22,7 +22,7 @@ export default function Sections() {
   }, []);
 
   return (
-    <div>
+    <div className="flex flex-col gap-4 max-w-4xl mx-auto">
       {/* Sticky buttons under Navbar */}
       <div className="sticky top-25 z-40   flex justify-center gap-6 py-3">
         <a

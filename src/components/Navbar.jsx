@@ -24,7 +24,7 @@ export default function Navbar() {
     >
       <div className=" mx-auto px-6 flex flex-col ">
         {/* Logo / Brand */}
-        <div className="flex items-center">
+        <div className="flex items-center md:gap-8">
           <img
             className={`transition-all duration-300 ${
               scrolled ? "w-10 h-10" : "w-16 h-16"

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://education-site.vercel.app/sitemap.xml
+Sitemap: https://distancelearningng.vercel.app/sitemap.xml

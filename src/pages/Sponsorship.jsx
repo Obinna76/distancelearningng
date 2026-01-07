@@ -70,10 +70,6 @@ export default function Sponsorship() {
             <br />
             Plot 644, Zambezi Crescent, Maitama, Abuja.
           </p>
-          <p>
-            📧 <span className="font-medium">Email:</span> example@email.com <br />
-            📞 <span className="font-medium">Phone:</span> +234 800 000 0000
-          </p>
         </div>
       </div>
     </section>

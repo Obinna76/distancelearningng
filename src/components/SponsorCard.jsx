@@ -24,38 +24,88 @@ export default function Sections() {
   return (
     <div className="flex flex-col gap-4 max-w-4xl mx-auto">
       {/* Sticky buttons under Navbar */}
-      <div className="sticky top-25 z-40   flex justify-center gap-6 py-3">
-        <a
-          href="#section1"
-          className={`px-4 py-2 rounded-lg font-semibold ${
+      <div className="sticky top-20 z-40 mb-8 px-3">
+  <div
+    className="
+      mx-auto
+      max-w-4xl
+      rounded-2xl
+      border border-green-100
+      bg-white/90
+      backdrop-blur-xl
+      shadow-xl
+      p-2
+    "
+  >
+    <div className="flex items-center justify-center gap-2 overflow-x-auto">
+      <a
+        href="#section1"
+        className={`
+          flex-shrink-0
+          rounded-xl
+          px-5
+          py-3
+          text-sm
+          md:text-base
+          font-semibold
+          transition-all
+          duration-300
+          ${
             activeSection === "section1"
-              ? "bg-green-700 text-white"
-              : "bg-gray-200 text-gray-700"
-          }`}
-        >
-          Section 1
-        </a>
-        <a
-          href="#section2"
-          className={`px-4 py-2 rounded-lg font-semibold ${
+              ? "bg-green-700 text-white shadow-lg shadow-green-700/20"
+              : "text-slate-700 hover:bg-green-50 hover:text-green-700"
+          }
+        `}
+      >
+        TVET
+      </a>
+
+      <a
+        href="#section2"
+        className={`
+          flex-shrink-0
+          rounded-xl
+          px-5
+          py-3
+          text-sm
+          md:text-base
+          font-semibold
+          transition-all
+          duration-300
+          ${
             activeSection === "section2"
-              ? "bg-green-700 text-white"
-              : "bg-gray-200 text-gray-700"
-          }`}
-        >
-          Section 2
-        </a>
-        <a
-          href="#section3"
-          className={`px-4 py-2 rounded-lg font-semibold ${
+              ? "bg-green-700 text-white shadow-lg shadow-green-700/20"
+              : "text-slate-700 hover:bg-green-50 hover:text-green-700"
+          }
+        `}
+      >
+        Polytechnics
+      </a>
+
+      <a
+        href="#section3"
+        className={`
+          flex-shrink-0
+          rounded-xl
+          px-5
+          py-3
+          text-sm
+          md:text-base
+          font-semibold
+          transition-all
+          duration-300
+          ${
             activeSection === "section3"
-              ? "bg-green-700 text-white"
-              : "bg-gray-200 text-gray-700"
-          }`}
-        >
-          Section 3
-        </a>
-      </div>
+              ? "bg-green-700 text-white shadow-lg shadow-green-700/20"
+              : "text-slate-700 hover:bg-green-50 hover:text-green-700"
+          }
+        `}
+      >
+        ODL
+      </a>
+    </div>
+  </div>
+</div>
 
 
       <div id="section1" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col gap-4 scroll-mt-44">

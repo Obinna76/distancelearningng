@@ -1,5 +1,4 @@
 import React from "react";
-import Hero from "../components/Hero";
 import SponsorCard from "../components/SponsorCard";
 
 export default function Home() {
@@ -7,9 +6,16 @@ export default function Home() {
 
   return (
     <>
-  <Hero />
   <section id="home" className="bg-gray-50">
     <div className="max-w-4xl mx-auto px-1">
+      <section className="bg-gray-100 py-6 text-center">
+        <div className=" mx-auto px-6 md:">
+          <h1 className="text-xl md:text-5xl font-bold text-green-700 leading-tight">
+            NATIONAL ADVOCACY AND SENSITIZATION ON IMPLEMENTATION OF OPEN DISTANCE LEARNING (ODL) FOR TECHNICAL, VOCATIONAL EDUCATION (TVET) PROGRAMMES IN POLYTECHNICS AND MONOTECHNICS
+
+          </h1>          
+        </div>
+      </section>
       <div className=" bg-white shadow-lg rounded-2xl p-4">
         <h2 className="text-2xl font-bold text-center mb-4 text-gray-800 px-10">
           TVET & Open Distance Learning in Nigeria

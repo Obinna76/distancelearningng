@@ -51,7 +51,7 @@ export default function PolytechnicList() {
   );
 
   return (
-    <div className="min-h-screen bg-gray-100 p-6 pt-30">
+    <div className="min-h-screen bg-gray-100 p-6 pb-16 pt-6">
       <div className="max-w-2xl mx-auto bg-white shadow-lg rounded-xl p-6">
         <h1 className="text-2xl font-bold text-center mb-4 text-green-700">
           List of participating Nigerian Polytechnics and allied institutions

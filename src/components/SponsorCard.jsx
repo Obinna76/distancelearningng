@@ -58,7 +58,7 @@ export default function Sections() {
       </div>
 
 
-      <div id="section1" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col gap-4 ">
+      <div id="section1" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col gap-4 scroll-mt-44">
         <h3 className="text-lg font-semibold">SECTION 1: Technical and Vocational Education and Training (TVET):</h3>      
         <p className="text-justify leading-relaxed">TVET stands for education or training, which is technical in nature and aimed to provide skills for a person related to a profession, in order for that person to get a job and provide a livelihood.
         TVET in Nigeria comprises formal education (organized programs as part of the school system) and non-formal education (organized classes outside the school system) in areas such as: 
@@ -116,7 +116,7 @@ export default function Sections() {
               <li> Innovation Enterprise Institutions (IEIs)</li>
             </nl>
             <nl>
-              <li>Other Technical colleges.</li>
+              <li>Other Technical colleges.</li>
             </nl>
           </div>
         </div>    
@@ -124,11 +124,11 @@ export default function Sections() {
 
 
       
-      <div id="section2" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col ">
+      <div id="section2" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col scroll-mt-44">
         <h3 className="text-lg font-semibold">SECTION 2: Polytechnics and Monotechnics :</h3>
-        <p className="text-justify leading-relaxed">Polytechnics in Nigeria are technical institutions that offer post-secondary programs that lead to diplomas and certificates. They are responsible for training the technical workforce needed to achieve the country’s development goals. Monotechnics in Nigeria are specialized technical institutions that offer technical education programs in a single scientific or technical subject. They are similar to polytechnics, but focus on a specific discipline or related group of disciplines.</p>
+        <p className="text-justify leading-relaxed">Polytechnics in Nigeria are technical institutions that offer post-secondary programs that lead to diplomas and certificates. They are responsible for training the technical workforce needed to achieve the country’s development goals. Monotechnics in Nigeria are specialized technical institutions that offer technical education programs in a single scientific or technical subject. They are similar to polytechnics, but focus on a specific discipline or related group of disciplines.</p>
       </div>
-      <div id="section3" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col gap-4">
+      <div id="section3" className="bg-white shadow-2xl rounded-lg p-6 flex flex-col gap-4 scroll-mt-44">
         <h3 className="text-lg font-semibold">SECTION 3 - Open Distance Learning (ODL):</h3>
         <p className="text-justify leading-relaxed">In realization of the fact that Technical and Vocational Education and Training
         (TVET) hold the key to Nigeria becoming technologically relevant and

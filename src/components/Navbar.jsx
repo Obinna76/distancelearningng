@@ -5,68 +5,135 @@ import coat from "../assets/nigeria-coat-of-arms.png";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
 
-  // shrink navbar on scroll
   useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 50);
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 40);
+    };
+
     window.addEventListener("scroll", handleScroll);
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // helper to get link classes
+  const navLinks = [
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+    { name: "Sponsors", path: "/sponsors" },
+    { name: "Contact", path: "/contact" },
+  ];
+
   const linkClass = (path) =>
     location.pathname === path
       ? "text-green-700 font-semibold"
-      : "text-gray-700 hover:text-green-600";
+      : "text-slate-700 hover:text-green-600";
 
   return (
-    <nav
-      className={`fixed top-0 w-full z-50 justify-between flex transition-all duration-300 ${
-        scrolled ? "bg-white shadow-md py-2" : "bg-white shadow-md py-6"
-      }`}
-    >
-      <div className="mx-auto px-6 flex flex-col">
-        <div className="flex items-center md:gap-8">
-          <img
-            className={`transition-all duration-300 ${scrolled ? "w-10 h-10" : "w-16 h-16"}`}
-            src={coat}
-            alt="Nigerian Coat of Arms"
-          />
-          <div className="mr-10 flex flex-col items-center">
-            <p
-              className={`font-bold transition-all duration-300 flex text-center ${
-                scrolled ? "text-lg text-green-700" : "text-2xl text-green-600"
-              }`}
-            >
-              FEDERAL MINISTRY OF EDUCATION
-            </p>
-            <p
-              className={`font-bold transition-all duration-600 flex text-center ${
-                scrolled ? "text-lg text-red-600 hidden" : "text-md text-red-600"
-              }`}
-            >
-              Polytechnic Education & Allied Institutions Department
-            </p>
+    <>
+      <nav
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+          scrolled
+            ? "bg-white/95 backdrop-blur-xl shadow-lg py-2"
+            : "bg-white py-4"
+        }`}
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between">
+            {/* LEFT */}
+            <div className="flex items-center gap-3">
+              <img
+                src={coat}
+                alt="Nigeria Coat of Arms"
+                className={`transition-all duration-500 object-contain ${
+                  scrolled
+                    ? "w-10 h-10 md:w-12 md:h-12"
+                    : "w-14 h-14 md:w-16 md:h-16"
+                }`}
+              />
 
-            {/* NAV LINKS (React Router) */}
-            <div className="flex gap-2 justify-center">
-              <Link to="/" className={linkClass("/")}>
-                Home |
-              </Link>
-              <Link to="/about" className={linkClass("/about")}>
-                About |
-              </Link>
-              <Link to="/sponsors" className={linkClass("/sponsors")}>
-                Sponsors |
-              </Link>
-              <Link to="/contact" className={linkClass("/contact")}>
-                Contact
-              </Link>
+              <div className="flex flex-col md:flex-row md:items-center md:gap-4">
+                <h1
+                  className={`font-bold leading-tight transition-all duration-500 text-center ${
+                    scrolled
+                      ? "text-sm md:text-lg text-green-700"
+                      : "text-sm md:text-xl text-green-700"
+                  }`}
+                >
+                  FEDERAL MINISTRY OF EDUCATION
+                </h1>
+
+                <p
+                  className={` md:block text-red-600 transition-all duration-500 text-center ${
+                    scrolled ? "text-xs" : "text-sm"
+                  }`}
+                >
+                  Polytechnic Education & Allied Institutions Department
+                </p>
+              </div>
             </div>
+
+            {/* DESKTOP MENU */}
+            <div className="hidden md:flex items-center gap-8">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  className={`${linkClass(
+                    link.path
+                  )} transition-all duration-300 relative group`}
+                >
+                  {link.name}
+
+                  <span
+                    className={`absolute left-0 -bottom-2 h-[2px] bg-green-600 transition-all duration-300 ${
+                      location.pathname === link.path
+                        ? "w-full"
+                        : "w-0 group-hover:w-full"
+                    }`}
+                  />
+                </Link>
+              ))}
+            </div>
+
+            {/* MOBILE BUTTON */}
+            <button
+              onClick={() => setMobileOpen(!mobileOpen)}
+              className="md:hidden text-green-700 text-2xl pl-4 focus:outline-none"
+            >
+              {mobileOpen ? <FaTimes /> : <FaBars />}
+            </button>
           </div>
         </div>
-      </div>
-    </nav>
+
+        {/* MOBILE MENU */}
+        <div
+          className={`md:hidden overflow-hidden transition-all duration-500 ${
+            mobileOpen ? "max-h-80 opacity-100" : "max-h-0 opacity-0"
+          }`}
+        >
+          <div className="bg-white border-t border-slate-100 shadow-lg">
+            {navLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                onClick={() => setMobileOpen(false)}
+                className={`block px-6 py-4 border-b border-slate-100 transition ${
+                  location.pathname === link.path
+                    ? "bg-green-50 text-green-700 font-semibold"
+                    : "text-slate-700 hover:bg-slate-50"
+                }`}
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </nav>
+
+      {/* SPACER */}
+      <div className="h-24 md:h-28" />
+    </>
   );
 }

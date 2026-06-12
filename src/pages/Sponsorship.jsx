@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Sponsorship() {
   return (
-    <section className="bg-gray-50 pt-40 pb-16 px-6 md:px-20">
+    <section className="bg-gray-50 pt-6 pb-16 px-6 md:px-20">
       <div className="max-w-5xl mx-auto text-center">
         {/* Title */}
         <h2 className="text-3xl md:text-4xl font-bold text-green-700 mb-6">
